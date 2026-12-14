@@ -1,4 +1,4 @@
-from persona import Persona
+from persona import persona
 class Dueño(Persona):
     def __init__(self, nombre, apellido, edad, rut, n_telefono, correo, dirrecion, altura, peso, nacionalidad, genero):
         super().__init__(nombre, apellido, edad, rut, n_telefono, correo, dirrecion, altura, peso, nacionalidad)
