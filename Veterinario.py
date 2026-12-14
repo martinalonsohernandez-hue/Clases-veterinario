@@ -15,3 +15,12 @@ class Veterinario(Empleado):
         super().__init__(año_experiencia)
         super().__init__(horario)
         super().__init__(genero)
+
+    def registrar_atencion(self):
+        print("Atención registrada")
+
+    def diagnosticar_mascota(self):
+        print("Diagnóstico realizado")
+
+    def recetar_medicamento(self):
+        print("Medicamento recetado")
