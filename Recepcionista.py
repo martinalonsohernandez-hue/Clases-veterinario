@@ -42,6 +42,7 @@ class Recepcionista(Empleado):
             f"Años de Experiencia: {self.__año_experiencia}, Horario: {self.__horario}, "
             f"Género: {self.__genero}"
 
+    
     def agendar_cita(self):
 
     def atender_cliente(self):
