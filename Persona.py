@@ -1,5 +1,8 @@
-class persona:
+class Persona:
+      # Aqui recibimos los datos de la persona 
      def __init__(self ,nombre, apellido, edad, rut, n_telefono, correo, direccion, altura, peso, nacionalidad, genero ):
+        
+      # Aqui guardamos los datos de la persona
         self.nombre  = nombre 
         self.apellido = apellido
         self.edad = edad
