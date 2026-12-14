@@ -1,4 +1,4 @@
-from Empleado import Veterinario
+from empleado import Empleado
 
 class Veterinario(Empleado):
     def __init__(self, nombre, apellido, edad, rut, n_telefono, correo, direccion, altura, peso, nacionalidad, año_experiencia, horario, genero):

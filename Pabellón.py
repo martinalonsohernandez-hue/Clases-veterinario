@@ -15,7 +15,10 @@ class Pabellón:
 
 
     def reservar_pabellón(self):
+        self.__estado = True
 
     def consultar_disponibilidad(self):
+        return not self.__estado
 
     def liberar_pabellón(self):
+        self.__estado = False
