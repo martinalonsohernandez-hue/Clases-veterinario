@@ -1,4 +1,4 @@
-
+from persona import Persona
 class Empleado(Persona):
 
     def __init__(self, nombre, apellido, edad, rut, n_telefono, correo, dirrecion, altura, peso, nacionalidad, año_experiencia, horario, genero):
