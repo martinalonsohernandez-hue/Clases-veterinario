@@ -12,6 +12,7 @@ class Cita:
         self.__tipo_atencion=tipo_atencion
         self.__veterinario=veterinario
         self.__receta=receta
+        paciente.agregar_cita(self)
 
     # Cambia el estado de la cita a confirmada
     def Confirmar_cita(self):

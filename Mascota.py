@@ -18,6 +18,9 @@ class Mascota:
         self.__historial = []
 
     # Reemplaza el peso y la alergia por los valores nuevos
+    def agregar_cita(self, cita):
+        self.__historial.append(cita) 
+
     def actualizar_datos(self, nuevo_peso, nueva_alergia):
         self.__peso = nuevo_peso
         self.__alergia = nueva_alergia
