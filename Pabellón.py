@@ -32,7 +32,7 @@ class Pabellón:
 
     # Consulta la diponibilidad, si es True está libre y  si es False ya lo reservaron
     def consultar_disponibilidad(self):
-         if self.Estado == True:
+         if self.__estado == True:
             print("El pabellón está disponible.")
          else:
             print("El pabellón está ocupado.")
