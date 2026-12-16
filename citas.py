@@ -12,15 +12,19 @@ class Cita:
         self.__tipo_atencion=tipo_atencion
         self.__veterinario=veterinario
         self.__receta=receta
-        paciente.agregar_cita(self)
 
+        paciente.agregar_cita(self)
+        veterinario.agregar_cita(self)
+        
     # Cambia el estado de la cita a confirmada
-    def Confirmar_cita(self):
-        self.__estado= "Confirmada"
+    def Confirmar_cita(self, pabellon):
+        self.__estado = "Confirmada"
+        pabellon.reservar_pabellón()
 
      # Cambia el estado de la cita a cancelada
-    def Cancelar_cita(self):
-        self.__estado= "Cancelada"  
+    def Cancelar_cita(self, pabellon):
+        self.__estado = "Cancelada"
+        pabellon.liberar_pabellón() 
 
       # Reemplaza la fecha anterior por la nueva
     def Modificar_fecha(self,nueva_fecha):

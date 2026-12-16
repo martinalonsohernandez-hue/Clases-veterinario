@@ -3,7 +3,7 @@ from datetime import date, datetime
 
 class Mascota:
     # Constructor: se ejecuta al crear una mascota y guarda sus datos
-    def __init__(self, nombre, edad, raza, microchip, animal, peso, color, sexo, fecha_nacimiento, alergia):
+    def __init__(self, nombre, edad, raza, microchip, animal, peso, color, sexo, fecha_nacimiento, alergia, dueño):
          # El doble guion bajo "__" hace privado cada atributo
         self.__nombre=nombre
         self.__edad=edad
@@ -16,11 +16,14 @@ class Mascota:
         self.__fecha_nacimiento=fecha_nacimiento
         self.__alergia=alergia
         self.__historial = []
+        self.__dueño=dueño
+        dueño.agregar_mascota(self)
 
-    # Reemplaza el peso y la alergia por los valores nuevos
+    
     def agregar_cita(self, cita):
         self.__historial.append(cita) 
 
+    # Reemplaza el peso y la alergia por los valores nuevos
     def actualizar_datos(self, nuevo_peso, nueva_alergia):
         self.__peso = nuevo_peso
         self.__alergia = nueva_alergia
@@ -42,3 +45,7 @@ class Mascota:
     # Devuelve el historial de la mascota
     def consultar_historial(self):
         return self.__historial
+
+    # Devuelve el nombre de la mascota
+    def get_nombre(self):
+        return self.__nombre
