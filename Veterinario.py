@@ -1,6 +1,6 @@
-from empleado import Empleado
+from empleado import empleado
 
-class Veterinario(Empleado):
+class Veterinario(empleado):
 
     # Constructor que recibe los datos del veterinario
     def __init__(self, nombre, apellido, edad, rut, n_telefono, correo, direccion, altura, peso, nacionalidad, año_experiencia, horario, genero):
