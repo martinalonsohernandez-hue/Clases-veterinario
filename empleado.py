@@ -2,8 +2,8 @@ from Persona import Persona #impor de la clase para que no falle
 class Empleado(Persona):
     
 #definir los atributos en base a la super clase persona colocandodolos en privado con doble guion bajo
-    def __init__(self, nombre, apellido, edad, rut, n_telefono, correo, dirrecion, altura, peso, nacionalidad, año_experiencia, horario, genero):
-        super().__init__(nombre, apellido, edad, rut, n_telefono, correo, dirrecion, altura, peso, nacionalidad, genero)
+    def __init__(self, nombre, apellido, edad, rut, n_telefono, correo, direcion, altura, peso, nacionalidad, año_experiencia, horario, genero):
+        super().__init__(nombre, apellido, edad, rut, n_telefono, correo, direcion, altura, peso, nacionalidad, genero)
         self.__año_experiencia = año_experiencia
         self.__horario = horario
 

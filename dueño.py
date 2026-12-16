@@ -2,8 +2,8 @@ from Persona import Persona #el import de la super clase
 
 #definir atributos que hereda de la super clase persona
 class Dueño(Persona):
-    def __init__(self, nombre, apellido, edad, rut, n_telefono, correo, dirrecion, altura, peso, nacionalidad, genero):
-        super().__init__(nombre, apellido, edad, rut, n_telefono, correo, dirrecion, altura, peso, nacionalidad, genero)
+    def __init__(self, nombre, apellido, edad, rut, n_telefono, correo, direcion, altura, peso, nacionalidad, genero):
+        super().__init__(nombre, apellido, edad, rut, n_telefono, correo, direcion, altura, peso, nacionalidad, genero)
         self.__mascotas=[]
 
 #el return o resumen de los datros otorgados

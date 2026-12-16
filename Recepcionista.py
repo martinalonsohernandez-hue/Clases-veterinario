@@ -3,9 +3,9 @@ from empleado import Empleado
 class Recepcionista(Empleado):
 
     # Atributos de la clase
-    def __init__(self, nombre, apellido, edad, rut, n_telefono, correo, dirrecion, altura, peso, nacionalidad, año_experiencia, horario, genero):
+    def __init__(self, nombre, apellido, edad, rut, n_telefono, correo, direcion, altura, peso, nacionalidad, año_experiencia, horario, genero):
         
-        super().__init__(nombre, apellido, edad, rut, n_telefono, correo, dirrecion, altura, peso, nacionalidad, año_experiencia, horario, genero)
+        super().__init__(nombre, apellido, edad, rut, n_telefono, correo, direcion, altura, peso, nacionalidad, año_experiencia, horario, genero)
 
 
     # el metodo str
@@ -21,10 +21,10 @@ class Recepcionista(Empleado):
 
     # Los metodos de la clase
     def agendar_cita(self, cita):
-        pass
+        print(f"La recepcionista {self.get_nombre()} ha agendado una cita.")
 
     def atender_cliente(self):
-        pass
+        print(f"La recepcionista {self.get_nombre()} está atendiendo a un cliente.")
 
     def cancelar_cita(self, cita):
-        pass
+        print(f"La recepcionista {self.get_nombre()} ha cancelado una cita.")
