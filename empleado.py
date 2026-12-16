@@ -1,16 +1,20 @@
-from Persona import Persona #impor de la clase para que no falle
+from persona import Persona #impor de la clase para que no falle
 class Empleado(Persona):
     
 #definir los atributos en base a la super clase persona colocandodolos en privado con doble guion bajo
-    def __init__(self, nombre, apellido, edad, rut, n_telefono, correo, direccion , altura, peso, nacionalidad, año_experiencia, horario, genero):
-
-         # Heredamos los atributos de Persona
-        super().__init__(nombre, apellido, edad, rut, n_telefono, correo, direccion, altura, peso, nacionalidad, genero)
-
-        # Atributos propios de Empleado
+    def __init__(self, nombre, apellido, edad, rut, n_telefono, correo, dirrecion, altura, peso, nacionalidad, año_experiencia, horario, genero):
+        super().__init__(nombre, apellido, edad, rut, n_telefono, correo, dirrecion, altura, peso, nacionalidad)
         self.__año_experiencia = año_experiencia
         self.__horario = horario
-
+        self.__genero = genero
+        self.__edad = edad
+        self.__rut = rut
+        self.__n_telefono = n_telefono
+        self.__correo = correo
+        self.__dirrecion = dirrecion
+        self.__altura = altura
+        self.__peso = peso
+        self.__nacionalidad = nacionalidad
 #definir años de experiencias defenir el return con  el valor de los años de experiencia
     def get_año_experiencia(self):
         return self.__año_experiencia
