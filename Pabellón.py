@@ -19,17 +19,25 @@ class Pabellón:
         self.__monitor = monitor
         self.__mouse = mouse
         
-        # False = libre, True = ocupado
+        # False = ocupado, True = libre
         self.__estado: bool = estado
 
-    # Marca el pabellón como ocupado
+    # comprueba si esta disponible, si es asi lo reserva y si no es asi no permite reservar 
     def reservar_pabellón(self):
-        self.__estado = True
+       if self.__estado == True:
+          self.__estado = False
+          print("Pabellón reservado correctamente.")
+       else:
+          print("El pabellón está ocupado.")
 
-    # Devuelve True si está libre y False si ya lo reservaron
+    # Consulta la diponibilidad, si es True está libre y  si es False ya lo reservaron
     def consultar_disponibilidad(self):
-        return not self.__estado
+         if self.Estado == True:
+            print("El pabellón está disponible.")
+         else:
+            print("El pabellón está ocupado.")
 
     # Desocupa el pabellón para que se pueda volver a usar
     def liberar_pabellón(self):
-        self.__estado = False
+        self.__estado = True
+        print("Pabellón Liberado correctamente.")
