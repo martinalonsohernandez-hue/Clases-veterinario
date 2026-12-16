@@ -1,6 +1,6 @@
-from empleado import Empleado
+from empleado import empleado
 
-class Recepcionista(Empleado):
+class Recepcionista(empleado):
 
     # Atributos de la clase
     def __init__(self, nombre, apellido, edad, rut, n_telefono, correo, direcion, altura, peso, nacionalidad, año_experiencia, horario, genero):
