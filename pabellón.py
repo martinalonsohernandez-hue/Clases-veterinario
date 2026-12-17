@@ -1,5 +1,5 @@
 class Pabellón:
-    # Constructor: inicializa los datos del pabellón. Por defecto empieza libre (False).
+    # Constructor: inicializa los datos del pabellón. Por defecto empieza libre (True).
     def __init__(self, tipo: str, sala: str, numero: int, capacidad: str, equipamiento: str, asientos: str, ventanas: str, aire_acondicionado: str, color: str, monitor: int, mouse: int, estado: bool = True):
         
         # atributos privados (__), características físicas del lugar
