@@ -3,20 +3,20 @@ from datetime import date, datetime
 
 class Mascota:
     # Constructor: se ejecuta al crear una mascota y guarda sus datos
-    def __init__(self, nombre, edad, raza, microchip, animal, peso, color, sexo, fecha_nacimiento, alergia, dueño):
+    def __init__(self, nombre: str, edad: int, raza: str, microchip: str, animal: str, peso: float, color: str, sexo: str, fecha_nacimiento: str, alergia: str, dueño: object):
          # El doble guion bajo "__" hace privado cada atributo
-        self.__nombre=nombre
-        self.__edad=edad
-        self.__raza=raza
-        self.__animal=animal
-        self.__microchip=microchip
-        self.__peso=peso
-        self.__color=color
-        self.__sexo=sexo
-        self.__fecha_nacimiento=fecha_nacimiento
-        self.__alergia=alergia
-        self.__historial = []
-        self.__dueño=dueño
+        self.__nombre: str=nombre
+        self.__edad: int=edad
+        self.__raza: str=raza
+        self.__animal: str=animal
+        self.__microchip: str=microchip
+        self.__peso: float=peso
+        self.__color: str=color
+        self.__sexo: str=sexo
+        self.__fecha_nacimiento: str=fecha_nacimiento
+        self.__alergia: str=alergia
+        self.__historial: list = []
+        self.__dueño: objetc=dueño
         dueño.agregar_mascota(self)
 
     
