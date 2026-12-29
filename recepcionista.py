@@ -3,7 +3,7 @@ from empleado import empleado
 class Recepcionista(empleado):
 
     # Atributos de la clase
-    def __init__(self, nombre, apellido, edad, rut, n_telefono, correo, direcion, altura, peso, nacionalidad, año_experiencia, horario, genero):
+    def __init__(self, nombre: str, apellido: str, edad: int, rut: str, n_telefono: str, correo: str, direccion: str, altura: float, peso: float, nacionalidad: str, genero: str, año_experiencia: int, horario: str):
         
         super().__init__(nombre, apellido, edad, rut, n_telefono, correo, direcion, altura, peso, nacionalidad, año_experiencia, horario, genero)
 
