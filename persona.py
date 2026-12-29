@@ -1,19 +1,19 @@
 class Persona:
       # Aqui recibimos los datos de la persona 
-     def __init__(self ,nombre, apellido, edad, rut, n_telefono, correo, direccion, altura, peso, nacionalidad, genero ):
+     def __init__(self ,nombre: str, apellido: str, edad: int, rut: str, n_telefono: str, correo: str, direccion: str, altura: float, peso: float, nacionalidad: str, genero: str ):
         
       # Aqui guardamos los datos de la persona
-        self.__nombre  = nombre 
-        self.__apellido = apellido
-        self.__edad = edad
-        self._rut = rut
-        self._n_telefono = n_telefono
-        self.__correo = correo 
-        self.__direccion = direccion 
-        self.__altura = altura
-        self.__peso = peso 
-        self.__nacionalidad = nacionalidad
-        self.__genero = genero
+        self.__nombre: str  = nombre 
+        self.__apellido: str = apellido
+        self.__edad: int = edad
+        self._rut: str = rut
+        self._n_telefono: str = n_telefono
+        self.__correo: str = correo 
+        self.__direccion: str = direccion 
+        self.__altura: float = altura
+        self.__peso: float = peso 
+        self.__nacionalidad: str = nacionalidad
+        self.__genero: str = genero
 
      def get_nombre(self):
         return self.__nombre
