@@ -2,10 +2,10 @@ from Persona import Persona #impor de la clase para que no falle
 class Empleado(Persona):
     
 #definir los atributos en base a la super clase persona colocandodolos en privado con doble guion bajo
-    def __init__(self, nombre, apellido, edad, rut, n_telefono, correo, direcion, altura, peso, nacionalidad, año_experiencia, horario, genero):
-        super().__init__(nombre, apellido, edad, rut, n_telefono, correo, direcion, altura, peso, nacionalidad, genero)
-        self.__año_experiencia = año_experiencia
-        self.__horario = horario
+    def __init__(self, nombre: str, apellido: str, edad: int, rut: str, n_telefono: str, correo: str, direccion: str, altura: float, peso: float, nacionalidad: str, genero: str, año_experiencia: int, horario: str):
+        super().__init__(nombre, apellido, edad, rut, n_telefono, correo, direccion, altura, peso, nacionalidad, genero)
+        self.__año_experiencia: int = año_experiencia
+        self.__horario: str = horario
 
 #definir años de experiencias defenir el return con  el valor de los años de experiencia
     def get_año_experiencia(self):
