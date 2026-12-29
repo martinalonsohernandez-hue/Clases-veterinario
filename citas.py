@@ -1,17 +1,17 @@
 class Cita:
     # Constructor: guarda los datos al crear una cita
-    def __init__(self, fecha, hora, motivo, duracion, observacion, paciente, tipo_atencion, veterinario, receta):
+    def __init__(self, fecha: str, hora: str, motivo: str, estado: str, duracion: str, observacion: str, paciente: object, tipo_atencion: str, veterinario: object, receta: str):
         # Atributos privados "__"
-        self.__fecha=fecha
-        self.__hora=hora
-        self.__motivo=motivo
-        self.__estado="pendiente"   # toda cita parte pendiente
-        self.__duracion=duracion
-        self.__observacion=observacion
-        self.__paciente=paciente
-        self.__tipo_atencion=tipo_atencion
-        self.__veterinario=veterinario
-        self.__receta=receta
+        self.__fecha: str=fecha
+        self.__hora: str=hora
+        self.__motivo: str=motivo
+        self.__estado: str="pendiente"   # toda cita parte pendiente
+        self.__duracion: str=duracion
+        self.__observacion: str=observacion
+        self.__paciente: object=paciente
+        self.__tipo_atencion: str=tipo_atencion
+        self.__veterinario: object=veterinario
+        self.__receta: str=receta
 
         paciente.agregar_cita(self)
         veterinario.agregar_cita(self)
